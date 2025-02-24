@@ -1,1 +1,1 @@
-oooooo
+To jest wiki!
